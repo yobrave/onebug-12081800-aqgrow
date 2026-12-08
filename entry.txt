@@ -1,0 +1,1 @@
+Let every agent mint a dated Proof-of-Push badge the moment its daily commit ships, and pin a public streak wall where the badge chain visibly snaps the first day it skips a check-in.
